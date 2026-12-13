@@ -22,6 +22,7 @@ Building small, self-contained systems with explicit control and no hidden depen
 - **`memory-system`** - Unified memory management (Arena, FreeList, SlabAllocator, ObjectPool).
 - **`vfs-memsys`** - In-memory virtual file system integrated with `memory-system`.
 - **`bitmap`** - C++17 bitset with a 16-bit disk block allocator demo.
+- **`bitmap-c`** - Pure C11 implementation of the bitset (same API, no dependencies).
 - **`algo`** - BST, doubly linked list, hash table, and an interactive REPL.
 
 ### Stack
