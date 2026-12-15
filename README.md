@@ -1,39 +1,38 @@
-### Albert Ghosting Frangle (Fisher)
+# Albert Ghosting Frangle
 
 Systems engineer. Low-level C/C++. Terminal, Vim, Arch Linux, FreeBSD.
 Building small, self-contained systems with explicit control and no hidden dependencies.
 
 ---
 
-### What I do
+## What I do
 
-- **Systems programming:** 16-bit virtual machines, custom boot chains, and low-level drivers.
-- **Data structures:** Bitsets, memory allocators, balanced trees, and hash tables.
-- **Philosophy of engineering:** Bounded meaning, explicit ownership, and logic over frameworks.
+- **Systems programming:** boot chains, custom assemblers, inode-based filesystems, low-level drivers.
+- **Data structures:** bitsets, memory allocators, balanced trees, hash tables.
+- **Philosophy of engineering:** bounded meaning, explicit ownership, logic over frameworks.
 
-### Current focus
+## Current focus
 
-- Auditing public repositories for memory safety (ASan/UBSan clean).
-- Developing CP+ (a custom 16-bit system: BIOS -> bootloader -> kernel -> init -> shell, custom assembler, inode-based filesystem, syscall gate, 42 selftests).
+- Keeping my public repositories ASan/UBSan clean.
 - Writing notes on C++ internals, Linux, and systems philosophy.
 
-### Public projects
+## Public projects
 
-- **`memory-system`** - Unified memory management (Arena, FreeList, SlabAllocator, ObjectPool).
-- **`vfs-memsys`** - In-memory virtual file system integrated with `memory-system`.
-- **`bitmap`** - C++17 bitset with a 16-bit disk block allocator demo.
-- **`bitmap-c`** - Pure C11 implementation of the bitset (same API, no dependencies).
-- **`algo`** - BST, doubly linked list, hash table, and an interactive REPL.
+- **[`memory-system`](https://github.com/AlbertFisher666/memory-system)** — Arena, FreeList, SlabAllocator, ObjectPool. C++17.
+- **[`vfs-memsys`](https://github.com/AlbertFisher666/vfs-memsys)** — In-memory VFS built on `memory-system`.
+- **[`bitmap`](https://github.com/AlbertFisher666/bitmap)** — C++17 bitset + 16-bit block allocator demo.
+- **[`bitmap-c`](https://github.com/AlbertFisher666/bitmap-c)** — Pure C11 port, same API, zero deps.
+- **[`algo`](https://github.com/AlbertFisher666/algo)** — BST, doubly linked list, hash table, interactive REPL.
 
-### Stack
+## Stack
 
-- **Languages:** C, C++, C#, Bash.
-- **Tools:** Vim, i3wm, Git, CMake, Make.
+- **Languages:** C, C++, Bash, x86 assembly.
+- **Tools:** Vim, i3wm, Git, CMake, Make, GDB, QEMU.
 - **Environment:** Arch Linux, FreeBSD.
 
-### Writing & Notes
+## Writing & Notes
 
-I write about C/C++, low-level systems, and the philosophy of bounded meaning.
+Notes on C/C++, low-level systems, and the philosophy of bounded meaning.
 - Telegram: [@agfarchive](https://t.me/agfarchive)
 
 ---
